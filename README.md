@@ -1,2 +1,5 @@
-# PedroPiedade_22503812
-projeto Django
+Pedro Piedade - a22503812
+
+Superuser:
+Username: admin
+Password : admin 
